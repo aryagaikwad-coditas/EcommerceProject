@@ -25,8 +25,5 @@ public class User {
 
     private String role; // role is admin or customer
 
-    @OneToMany(cascade = CascadeType.ALL)
-    private List<Order> orders;
-
 
 }

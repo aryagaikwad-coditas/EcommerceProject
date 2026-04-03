@@ -26,7 +26,7 @@ public class OrderService {
         if(product.getStock() < quantity) {
             throw new RuntimeException("product not enough stock");
         }
-         product.setStock(product.getStock() - quantity);
+        product.setStock(product.getStock() - quantity);
         Order order = Order.builder().user(user).product(product).quantity(quantity).totalPrice(product.getPrice()).status("CREATED").createdAt(LocalDateTime.now()).build();
 
         return orderRepository.save(order);

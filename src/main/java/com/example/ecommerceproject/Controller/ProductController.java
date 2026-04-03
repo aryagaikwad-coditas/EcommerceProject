@@ -17,5 +17,4 @@ public class ProductController {
         return productService.updateProduct(userId,productId,price,stock);
     }
 
-
 }
