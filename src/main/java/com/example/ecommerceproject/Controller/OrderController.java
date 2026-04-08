@@ -25,7 +25,6 @@ public class OrderController {
         return orderService.placeOrder(userId,productId,quantity);
     }
 
-
     @PutMapping("/cancel")
     public Order cancelOrder(@RequestParam Long userId, @RequestParam Long orderId){
         return orderService.cancelOrder(userId,orderId);

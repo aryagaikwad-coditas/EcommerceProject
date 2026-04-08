@@ -11,7 +11,7 @@ import java.time.LocalDateTime;
 @AllArgsConstructor
 @NoArgsConstructor
 @Builder
-
+@Table(name = "orders")
 public class Order {
 
     @Id
@@ -28,12 +28,12 @@ public class Order {
 
     // ONE USER CAN HAVE MULTIPLE ORDER
     @ManyToOne
-    @JoinColumn(name = "user_id" , referencedColumnName = "id")
+    @JoinColumn
     private User user;
 
     // multiple order have same product
     @ManyToOne
-    @JoinColumn(name = "product_id" , referencedColumnName = "id")
+    @JoinColumn
     private Product product;
 
 }
